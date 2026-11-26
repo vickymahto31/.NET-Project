@@ -10,13 +10,6 @@
         <p style="font-size: 0.9rem; color: var(--text-secondary);">Sign in to review reported posts and manage platform safety.</p>
     </div>
 
-    <!-- College Viva Demo Credentials Reminder -->
-    <div class="alert alert-info py-2 px-3 mb-4" style="font-size: 0.85rem; border-radius: var(--radius-md);">
-        <strong>Demo Credentials:</strong><br />
-        Username: <code>admin</code><br />
-        Password: <code>Admin@123</code>
-    </div>
-
     <div class="form-card">
         <form asp-controller="Admin" asp-action="Login" method="post">
             @Html.AntiForgeryToken()
